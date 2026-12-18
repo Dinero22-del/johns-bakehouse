@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Visit &amp; Order | JOHN'S BAKEHOUSE</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a class="brand" href="index.html">JOHN'S BAKEHOUSE</a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Menu</a></li>
+          <li><a href="contact.html" aria-current="page">Visit &amp; Order</a></li>
+        </ul>
+      </nav>
+      <button id="theme-toggle" class="btn-secondary" type="button" aria-pressed="false">
+        Dark Mode
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Get in Touch or Reserve a Box</h1>
+      <p>Planning a meeting, family gathering, or weekend pickup? Send a note below.</p>
+    </section>
+
+    <section class="form-section" aria-labelledby="order-form-heading">
+      <h2 id="order-form-heading">Inquiry Form</h2>
+      <form id="inquiry-form" class="contact-form">
+        <div class="field">
+          <label for="full-name">Your Name</label>
+          <input id="full-name" name="fullName" type="text" required placeholder="Ama Mensah" />
+        </div>
+
+        <div class="field">
+          <label for="email">Email Address</label>
+          <input id="email" name="email" type="email" required placeholder="ama@example.com" />
+        </div>
+
+        <div class="field">
+          <label for="pickup-date">Preferred Pickup Date</label>
+          <input id="pickup-date" name="pickupDate" type="date" required />
+        </div>
+
+        <div class="field">
+          <label for="notes">What would you like to order or ask?</label>
+          <textarea id="notes" name="notes" rows="4" required placeholder="6 butter croissants and 1 sourdough loaf..."></textarea>
+        </div>
+
+        <button class="btn-primary" type="submit">Send Request</button>
+        <p id="form-status" class="status-msg" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>JOHN'S BAKEHOUSE &bull; Open Tue–Sun, 7:00 AM – 6:00 PM</p>
+      <a href="index.html">&larr; Back to Menu</a>
+    </div>
+  </footer>
+</body>
+</html>

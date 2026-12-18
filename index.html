@@ -1,0 +1,92 @@
+]<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JOHN'S BAKEHOUSE| Neighborhood Bakery &amp; Coffee</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a class="brand" href="index.html"> JOHN'S BAKEHOUSE</a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" aria-current="page">Menu</a></li>
+          <li><a href="contact.html">Visit &amp; Order</a></li>
+        </ul>
+      </nav>
+      <button id="theme-toggle" class="btn-secondary" type="button" aria-pressed="false">
+        Dark Mode
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Freshly baked mornings🎂🥮, brewed close to home.</h1>
+      <p>
+        Small-batch pastries🧁🥯, warm bread, and freshly roasted coffee made daily
+        for KNUST students.
+      </p>
+    </section>
+
+    <section aria-labelledby="menu-heading">
+      <div class="menu-header">
+        <h2 id="menu-heading">Today's Offerings</h2>
+        <div class="filter-group" role="group" aria-label="Filter items by category">
+          <button class="filter-btn active" data-category="all" type="button">All</button>
+          <button class="filter-btn" data-category="baked" type="button">Baked Goods</button>
+          <button class="filter-btn" data-category="drinks" type="button">Coffee &amp; Drinks</button>
+        </div>
+      </div>
+
+      <div class="grid">
+        <article class="card" data-category="baked">
+          <img
+            src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=80"
+            alt="Golden crusty sourdough loaves resting on a wooden board"
+          />
+          <div class="card-body">
+            <h3>Country Sourdough</h3>
+            <p>Naturally leavened with a crisp crust and tender, tangy crumb.</p>
+            <span class="price">GHS 35</span>
+          </div>
+        </article>
+
+        <article class="card" data-category="baked">
+          <img
+            src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=800&q=80"
+            alt="Flaky butter croissants arranged on a baking tray"
+          />
+          <div class="card-body">
+            <h3>Butter Croissant</h3>
+            <p>Laminated over three days for airy layers and a rich finish.</p>
+            <span class="price">GHS 20</span>
+          </div>
+        </article>
+
+        <article class="card" data-category="drinks">
+          <img
+            src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=800&q=80"
+            alt="Ceramic cup of freshly poured latte with light foam art"
+          />
+          <div class="card-body">
+            <h3>House Latte</h3>
+            <p>Double espresso pulled to order with steamed milk or oat milk.</p>
+            <span class="price">GHS 25</span>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>JOHN'S BAKEHOUSE&bull; Open Tue–Sun, 7:00 AM – 6:00 PM</p>
+      <a href="contact.html">Request a custom box &rarr;</a>
+    </div>
+  </footer>
+</body>
+</html>
